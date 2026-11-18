@@ -39,7 +39,7 @@ const Navbar = () => {
 
   return (
     <header className="w-full sticky top-0 z-50">
-      <div className="w-full bg-[#3b116b] text-white text-xs sm:text-sm py-2 px-4 text-center font-medium tracking-wide">
+      <div className="w-full bg-[#5045EF] text-white text-xs sm:text-sm py-2 px-4 text-center font-medium tracking-wide">
         <p className="flex items-center justify-center gap-1.5">
           <span>🔥</span>
           <span>
@@ -49,9 +49,9 @@ const Navbar = () => {
         </p>
       </div>
 
-      <nav className="w-full bg-white dark:bg-[#070610] border-b border-zinc-200 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 transition-colors duration-200">
+      <nav className="w-full bg-[#EFF0FE] dark:bg-[#070610] border-b border-zinc-200 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 transition-colors duration-200">
         <div className="container-width">
-          <div className="flex items-center justify-between h-20">
+          <div className="flex items-center justify-between h-14">
             <Link href="/" className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-[#4f46e5] flex items-center justify-center text-white">
                 <Sparkles className="w-5 h-5 fill-current" />

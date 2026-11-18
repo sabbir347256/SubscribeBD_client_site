@@ -19,7 +19,7 @@ const Herosection = () => {
   return (
     <section className="relative overflow-hidden  transition-colors duration-200 pt-8 pb-16">
       <div className="container-width">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[550px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12  min-h-[550px]">
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-border text-xs sm:text-sm font-medium text-foreground">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
