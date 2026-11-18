@@ -17,7 +17,7 @@ const Herosection = () => {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-background text-foreground transition-colors duration-200 pt-8 pb-16">
+    <section className="relative overflow-hidden  transition-colors duration-200 pt-8 pb-16">
       <div className="container-width">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[550px]">
           <div className="lg:col-span-7 space-y-6">
@@ -28,15 +28,13 @@ const Herosection = () => {
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.2]">
               প্রিমিয়াম অ্যাপ,{" "}
-              <span className="text-[#3b82f6] dark:text-[#60a5fa]">
-                বাংলাদেশি টাকায়
-              </span>{" "}
-              — সহজে, নিরাপদে
+              <span className="text-[#3b82f6] dark:text-[#60a5fa]">বাংলাদেশি টাকায়</span> — সহজে,
+              নিরাপদে
             </h1>
 
             <p className="text-base sm:text-lg text-muted max-w-xl font-normal leading-relaxed">
-              ChatGPT, Gemini, Canva, Netflix, VPN — ডলার কার্ড ছাড়াই
-              বিকাশ/নগদে কিনুন। সব সাবস্ক্রিপশনে রিপ্লেসমেন্ট গ্যারান্টি।
+              ChatGPT, Gemini, Canva, Netflix, VPN — ডলার কার্ড ছাড়াই বিকাশ/নগদে
+              কিনুন। সব সাবস্ক্রিপশনে রিপ্লেসমেন্ট গ্যারান্টি।
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -69,9 +67,7 @@ const Herosection = () => {
                   <span>৪.৯</span>
                   <Star className="w-5 h-5 text-amber-400 fill-amber-400" />
                 </h3>
-                <p className="text-xs sm:text-sm text-muted mt-0.5">
-                  গড় রেটিং
-                </p>
+                <p className="text-xs sm:text-sm text-muted mt-0.5">গড় রেটিং</p>
               </div>
               <div>
                 <h3 className="text-2xl sm:text-3xl font-bold text-foreground">

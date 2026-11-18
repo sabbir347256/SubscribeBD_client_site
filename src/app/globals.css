@@ -3,25 +3,25 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #101828;
+  --background: #f1f3fc;
+  --foreground: #0f172a;
   --primary: #2563eb;
-  --secondary: #6366f1;
-  --dark: #101828;
-  --muted: #64748b;
-  --border: #eaf0f8;
-  --surface: #f7f9ff;
+  --secondary: #4f46e5;
+  --dark: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --surface: #ffffff;
 }
 
 .dark {
-  --background: #090814;
+  --background: #04030d;
   --foreground: #ffffff;
   --primary: #6366f1;
-  --secondary: #818cf8;
+  --secondary: #3b82f6;
   --dark: #ffffff;
   --muted: #94a3b8;
   --border: rgba(255, 255, 255, 0.08);
-  --surface: #151426;
+  --surface: #0d0b1e;
 }
 
 @theme inline {
@@ -49,18 +49,31 @@ html {
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image: 
+    radial-gradient(circle 600px at 0% 0%, rgba(37, 99, 235, 0.18) 0%, transparent 70%),
+    radial-gradient(circle 600px at 100% 0%, rgba(147, 51, 234, 0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(37, 99, 235, 0.15), transparent);
+  background-repeat: no-repeat;
   color: var(--foreground);
   font-family: var(--font-bengali), var(--font-inter), Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body {
+  background-color: var(--background);
+  background-image: 
+    radial-gradient(circle 800px at 0% 0%, rgba(59, 130, 246, 0.45) 0%, transparent 65%),
+    radial-gradient(circle 800px at 100% 0%, rgba(168, 85, 247, 0.45) 0%, transparent 65%),
+    radial-gradient(ellipse 100% 70% at 50% -10%, rgba(99, 102, 241, 0.5), transparent);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
 }
 
 .container-width {
   width: 100%;
-  max-width: 1440px;
+  max-width: 1140px;
   margin-inline: auto;
   padding-inline: 24px;
 }
@@ -88,6 +101,16 @@ section {
   }
   100% {
     transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }
 

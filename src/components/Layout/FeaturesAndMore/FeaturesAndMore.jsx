@@ -88,7 +88,7 @@ const FeaturesAndMore = () => {
   ];
 
   return (
-    <div className="bg-background text-foreground space-y-20 py-12">
+    <div className=" text-foreground space-y-20 py-12">
       <div className="container-width space-y-6">
         <div>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
@@ -105,7 +105,7 @@ const FeaturesAndMore = () => {
               key={idx}
               className="bg-surface border border-border p-5 rounded-2xl space-y-3"
             >
-              <div className="w-10 h-10 rounded-xl bg-background border border-border flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl  border border-border flex items-center justify-center">
                 {item.icon}
               </div>
               <h3 className="font-bold text-base">{item.title}</h3>

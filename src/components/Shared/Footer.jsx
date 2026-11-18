@@ -35,7 +35,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Facebook"
-                className="w-10 h-10 rounded-xl bg-background border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
+                className="w-10 h-10 rounded-xl  border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
               >
                 {/* <Facebook className="w-4 h-4" /> */}
               </a>
@@ -44,7 +44,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="WhatsApp"
-                className="w-10 h-10 rounded-xl bg-background border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
+                className="w-10 h-10 rounded-xl  border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
               >
                 <MessageCircle className="w-4 h-4" />
               </a>
@@ -53,7 +53,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Telegram"
-                className="w-10 h-10 rounded-xl bg-background border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
+                className="w-10 h-10 rounded-xl  border border-border flex items-center justify-center text-muted hover:text-foreground transition-colors"
               >
                 <Send className="w-4 h-4" />
               </a>

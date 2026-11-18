@@ -210,7 +210,7 @@ const HomeProduct = () => {
   });
 
   return (
-    <section className="bg-background text-foreground transition-colors duration-200 py-12">
+    <section className=" text-foreground transition-colors duration-200 py-12">
       <div className="container-width space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-2">
@@ -305,7 +305,7 @@ const HomeProduct = () => {
                     ))}
                   </div>
 
-                  <div className="grid grid-cols-2 gap-1.5 bg-background p-1.5 rounded-xl border border-border">
+                  <div className="grid grid-cols-2 gap-1.5  p-1.5 rounded-xl border border-border">
                     {product.plans.map((plan, pIdx) => (
                       <button
                         key={pIdx}
@@ -343,7 +343,7 @@ const HomeProduct = () => {
                     </button>
                     <button
                       aria-label="Add to cart"
-                      className="w-10 h-10 bg-background hover:bg-border border border-border rounded-xl flex items-center justify-center text-muted hover:text-foreground transition-colors shrink-0"
+                      className="w-10 h-10  hover:bg-border border border-border rounded-xl flex items-center justify-center text-muted hover:text-foreground transition-colors shrink-0"
                     >
                       <ShoppingCart className="w-4 h-4" />
                     </button>
