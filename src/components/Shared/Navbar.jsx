@@ -41,7 +41,7 @@ const Navbar = () => {
   };
 
   const navItems = [
-    { title: "প্রোডাক্ট", path: "#products" },
+    { title: "প্রোডাক্ট", path: "/products" },
     { title: "কেন আমরা", path: "#why-us" },
     { title: "কীভাবে কিনবেন", path: "#how-to-buy" },
     { title: "প্রশ্নোত্তর", path: "#faq" },

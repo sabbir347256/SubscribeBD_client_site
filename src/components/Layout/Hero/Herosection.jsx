@@ -16,6 +16,57 @@ const Herosection = () => {
     "Adobe CC",
   ];
 
+  const subscriptions = [
+    {
+      name: "ChatGPT Plus",
+      sub: "AI Assistant",
+      logo: "C",
+      color: "bg-emerald-600",
+    },
+    {
+      name: "Canva Pro",
+      sub: "Design Tool",
+      logo: "Ca",
+      color: "bg-violet-600",
+    },
+    {
+      name: "Netflix",
+      sub: "Entertainment",
+      logo: "N",
+      color: "bg-red-600",
+    },
+    {
+      name: "Gemini Advanced",
+      sub: "AI Assistant",
+      logo: "G",
+      color: "bg-blue-600",
+    },
+    {
+      name: "Spotify",
+      sub: "Music Streaming",
+      logo: "S",
+      color: "bg-green-600",
+    },
+    {
+      name: "YouTube Premium",
+      sub: "Video Streaming",
+      logo: "Y",
+      color: "bg-red-500",
+    },
+    {
+      name: "Adobe CC",
+      sub: "Creative Suite",
+      logo: "A",
+      color: "bg-rose-600",
+    },
+    {
+      name: "NordVPN",
+      sub: "Online Security",
+      logo: "N",
+      color: "bg-sky-600",
+    },
+  ];
+
   return (
     <div className="relative overflow-hidden  transition-colors duration-200 pt-8 pb-16">
       <div className="container-width">
@@ -92,56 +143,7 @@ const Herosection = () => {
                 <div className="absolute left-1/2 top-1/2 h-px w-[390px] -translate-x-1/2 -translate-y-1/2 bg-emerald-500/15" />
 
                 <div className="hero-orbit-track absolute inset-0">
-                  {[
-                    {
-                      name: "ChatGPT Plus",
-                      sub: "AI Assistant",
-                      logo: "C",
-                      color: "bg-emerald-600",
-                    },
-                    {
-                      name: "Canva Pro",
-                      sub: "Design Tool",
-                      logo: "Ca",
-                      color: "bg-purple-600",
-                    },
-                    {
-                      name: "Netflix",
-                      sub: "Entertainment",
-                      logo: "N",
-                      color: "bg-red-600",
-                    },
-                    {
-                      name: "Gemini Advanced",
-                      sub: "AI Assistant",
-                      logo: "G",
-                      color: "bg-blue-600",
-                    },
-                    {
-                      name: "Spotify",
-                      sub: "Music Streaming",
-                      logo: "S",
-                      color: "bg-green-600",
-                    },
-                    {
-                      name: "YouTube Premium",
-                      sub: "Video Streaming",
-                      logo: "Y",
-                      color: "bg-red-500",
-                    },
-                    {
-                      name: "Adobe CC",
-                      sub: "Creative Suite",
-                      logo: "A",
-                      color: "bg-rose-600",
-                    },
-                    {
-                      name: "NordVPN",
-                      sub: "Online Security",
-                      logo: "N",
-                      color: "bg-sky-600",
-                    },
-                  ].map((item, index) => (
+                  {subscriptions?.map((item, index) => (
                     <div
                       key={item.name}
                       className="hero-orbit-item absolute"
