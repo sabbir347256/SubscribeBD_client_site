@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Star } from "lucide-react";
+import { ArrowRight, CheckCircle2, Sparkles, Star } from "lucide-react";
 
 const Herosection = () => {
   const brandList = [
@@ -17,7 +17,7 @@ const Herosection = () => {
   ];
 
   return (
-    <section className="relative overflow-hidden  transition-colors duration-200 pt-8 pb-16">
+    <div className="relative overflow-hidden  transition-colors duration-200 pt-8 pb-16">
       <div className="container-width">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12  min-h-[550px]">
           <div className="lg:col-span-7 space-y-6">
@@ -28,13 +28,15 @@ const Herosection = () => {
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.2]">
               প্রিমিয়াম অ্যাপ,{" "}
-              <span className="text-[#3b82f6] dark:text-[#60a5fa]">বাংলাদেশি টাকায়</span> — সহজে,
-              নিরাপদে
+              <span className="text-[#3b82f6] dark:text-[#60a5fa]">
+                বাংলাদেশি টাকায়
+              </span>{" "}
+              — সহজে, নিরাপদে
             </h1>
 
             <p className="text-base sm:text-lg text-muted max-w-xl font-normal leading-relaxed">
-              ChatGPT, Gemini, Canva, Netflix, VPN — ডলার কার্ড ছাড়াই বিকাশ/নগদে
-              কিনুন। সব সাবস্ক্রিপশনে রিপ্লেসমেন্ট গ্যারান্টি।
+              ChatGPT, Gemini, Canva, Netflix, VPN — ডলার কার্ড ছাড়াই
+              বিকাশ/নগদে কিনুন। সব সাবস্ক্রিপশনে রিপ্লেসমেন্ট গ্যারান্টি।
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -67,7 +69,9 @@ const Herosection = () => {
                   <span>৪.৯</span>
                   <Star className="w-5 h-5 text-amber-400 fill-amber-400" />
                 </h3>
-                <p className="text-xs sm:text-sm text-muted mt-0.5">গড় রেটিং</p>
+                <p className="text-xs sm:text-sm text-muted mt-0.5">
+                  গড় রেটিং
+                </p>
               </div>
               <div>
                 <h3 className="text-2xl sm:text-3xl font-bold text-foreground">
@@ -78,61 +82,106 @@ const Herosection = () => {
             </div>
           </div>
 
-          <div className="lg:col-span-5 relative hidden lg:block h-[420px]">
-            <div className="absolute top-4 right-10 bg-surface border border-border p-4 rounded-2xl shadow-card w-64 animate-[float_5s_ease-in-out_infinite]">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500 flex items-center justify-center text-white font-bold text-lg">
-                  C
-                </div>
-                <div>
-                  <h4 className="font-bold text-sm text-foreground">
-                    ChatGPT Plus
-                  </h4>
-                  <p className="text-xs text-muted">৳৯,৪৫০ / মাস</p>
-                </div>
-              </div>
-            </div>
+          <div className="col-span-full mt-8 flex w-full items-center justify-center overflow-visible lg:col-span-5 lg:mt-0">
+            <div className="hero-orbit-viewport relative flex h-[360px] w-full max-w-[460px] items-center justify-center sm:h-[420px] lg:h-[460px]">
+              <div className="hero-orbit relative h-[460px] w-[460px] shrink-0">
+                <div className="absolute left-1/2 top-1/2 h-[390px] w-[390px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-emerald-500/20" />
+                <div className="absolute left-1/2 top-1/2 h-[310px] w-[310px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-emerald-500/15" />
+                <div className="absolute left-1/2 top-1/2 h-[210px] w-[210px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-emerald-500/10" />
+                <div className="absolute left-1/2 top-1/2 h-[390px] w-px -translate-x-1/2 -translate-y-1/2 bg-emerald-500/15" />
+                <div className="absolute left-1/2 top-1/2 h-px w-[390px] -translate-x-1/2 -translate-y-1/2 bg-emerald-500/15" />
 
-            <div className="absolute top-36 right-48 bg-surface border border-border p-4 rounded-2xl shadow-card w-64 animate-[float_6s_ease-in-out_infinite_1s]">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-purple-600 flex items-center justify-center text-white font-bold text-sm">
-                  Ca
+                <div className="hero-orbit-track absolute inset-0">
+                  {[
+                    {
+                      name: "ChatGPT Plus",
+                      sub: "AI Assistant",
+                      logo: "C",
+                      color: "bg-emerald-600",
+                    },
+                    {
+                      name: "Canva Pro",
+                      sub: "Design Tool",
+                      logo: "Ca",
+                      color: "bg-purple-600",
+                    },
+                    {
+                      name: "Netflix",
+                      sub: "Entertainment",
+                      logo: "N",
+                      color: "bg-red-600",
+                    },
+                    {
+                      name: "Gemini Advanced",
+                      sub: "AI Assistant",
+                      logo: "G",
+                      color: "bg-blue-600",
+                    },
+                    {
+                      name: "Spotify",
+                      sub: "Music Streaming",
+                      logo: "S",
+                      color: "bg-green-600",
+                    },
+                    {
+                      name: "YouTube Premium",
+                      sub: "Video Streaming",
+                      logo: "Y",
+                      color: "bg-red-500",
+                    },
+                    {
+                      name: "Adobe CC",
+                      sub: "Creative Suite",
+                      logo: "A",
+                      color: "bg-rose-600",
+                    },
+                    {
+                      name: "NordVPN",
+                      sub: "Online Security",
+                      logo: "N",
+                      color: "bg-sky-600",
+                    },
+                  ].map((item, index) => (
+                    <div
+                      key={item.name}
+                      className="hero-orbit-item absolute"
+                      style={{ "--angle": `${index * 45}deg` }}
+                    >
+                      <div className="hero-orbit-card flex w-[124px] items-center gap-2.5 rounded-xl border border-border bg-surface p-3 shadow-card">
+                        <div
+                          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${item.color} text-sm font-bold text-white`}
+                        >
+                          {item.logo}
+                        </div>
+                        <div className="min-w-0">
+                          <h4 className="truncate text-xs font-bold text-foreground">
+                            {item.name}
+                          </h4>
+                          <p className="mt-0.5 truncate text-[10px] text-muted">
+                            {item.sub}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
                 </div>
-                <div>
-                  <h4 className="font-bold text-sm text-foreground">
-                    Canva Pro
-                  </h4>
-                  <p className="text-xs text-muted">৳৯২০ / মাস</p>
-                </div>
-              </div>
-            </div>
 
-            <div className="absolute top-48 right-0 bg-surface border border-border p-4 rounded-2xl shadow-card w-64 animate-[float_5.5s_ease-in-out_infinite_0.5s]">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center text-white font-bold text-sm">
-                  N
-                </div>
-                <div>
-                  <h4 className="font-bold text-sm text-foreground">
-                    Netflix Premium
-                  </h4>
-                  <p className="text-xs text-muted">৳৩৫০ / মাস</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="absolute bottom-2 right-24 bg-surface border border-border p-4 rounded-2xl shadow-card w-64 animate-[float_7s_ease-in-out_infinite_1.5s]">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-sm">
-                  G
-                </div>
-                <div>
-                  <h4 className="font-bold text-sm text-foreground">
-                    Gemini Advanced
-                  </h4>
-                  <p className="text-xs flex items-center gap-1 text-emerald-500 font-medium">
-                    <CheckCircle2 className="w-3.5 h-3.5" /> একটিভ হয়েছে
+                <div className="absolute left-1/2 top-1/2 z-10 flex h-36 w-36 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border-2 border-emerald-500/50 bg-surface text-center shadow-[0_0_45px_rgba(16,185,129,0.15)]">
+                  <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500 text-white">
+                    <Sparkles className="h-5 w-5" />
+                  </div>
+                  <h3 className="text-sm font-extrabold tracking-wide text-foreground">
+                    SUBSCRIBE BD
+                  </h3>
+                  <p className="mt-1 text-[10px] font-semibold uppercase tracking-widest text-emerald-500">
+                    Premium Hub
                   </p>
+                  <div className="mt-2 flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-2.5 py-1">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                    <span className="text-[9px] font-semibold text-emerald-500">
+                      All Services Active
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -153,7 +202,7 @@ const Herosection = () => {
           ))}
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 
