@@ -1,4 +1,4 @@
-"use client";
+'use client';
 
 import React, { useState } from "react";
 import { Search, Check, ShoppingCart, Sparkles } from "lucide-react";

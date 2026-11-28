@@ -2,6 +2,7 @@ import { Inter, Hind_Siliguri } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Shared/Navbar";
 import Footer from "@/components/Shared/Footer";
+import AuthProvider from "@/components/AuthProvider/AuthContext";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -29,9 +30,11 @@ export default function RootLayout({ children }) {
       className={`${inter.variable} ${hindSiliguri.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-bengali">
-        <Navbar />
-        {children}
-        <Footer></Footer>
+        <AuthProvider>
+          <Navbar />
+          {children}
+          <Footer></Footer>
+        </AuthProvider>
       </body>
     </html>
   );
